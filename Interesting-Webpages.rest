@@ -1,6 +1,7 @@
 Learning Elm
 ------------
-  `Heise-Verlag: Weboberflächenentwicklung mit Elm vom 08.02.2019 <https://m.heise.de/developer/artikel/Weboberflaechenentwicklung-mit-Elm-4301420.html?seite=all>`
+
+  `Heise-Verlag: Weboberflächenentwicklung mit Elm vom 08.02.2019 <https://m.heise.de/developer/artikel/Weboberflaechenentwicklung-mit-Elm-4301420.html?seite=all>`_
  https://guide.elm-lang.org
  https://guide.elm-lang.org/core_language.html
  https://guide.elm-lang.org/install/editor.html
