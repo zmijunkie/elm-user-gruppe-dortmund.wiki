@@ -24,3 +24,7 @@ Building a SPA
 --------------
  https://github.com/rogeriochaves/spades
  https://github.com/gothinkster/realworld
+
+A statically typed site generator
+---------------------------------
+https://elm-pages.com
