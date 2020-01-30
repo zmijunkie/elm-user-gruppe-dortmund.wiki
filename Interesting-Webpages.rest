@@ -2,9 +2,9 @@ Learning Elm
 ------------
 
   `Heise-Verlag: Weboberflächenentwicklung mit Elm vom 08.02.2019 <https://m.heise.de/developer/artikel/Weboberflaechenentwicklung-mit-Elm-4301420.html?seite=all>`_
- `<https://guide.elm-lang.org`_
- `<https://guide.elm-lang.org/core_language.html`_
- `<https://guide.elm-lang.org/install/editor.html`_
+ `Elm Guide<https://guide.elm-lang.org`_
+ `Elm Guide Core Language<https://guide.elm-lang.org/core_language.html`_
+ `Elm Guide Editor <https://guide.elm-lang.org/install/editor.html`_
 
 Learning Functional Programming
 -------------------------------
