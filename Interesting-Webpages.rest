@@ -28,3 +28,9 @@ Building a SPA
 A statically typed site generator
 ---------------------------------
 https://elm-pages.com
+
+
+Haskell - the programming Language Elm was made with
+----------------------------------------------------
+http://dev.stephendiehl.com/hask/
+https://www.youtube.com/watch?v=re96UgMk6GQ Simon Peyton Jones
