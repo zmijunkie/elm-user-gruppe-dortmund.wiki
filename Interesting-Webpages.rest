@@ -35,3 +35,4 @@ Haskell - the programming Language Elm was made with
 http://dev.stephendiehl.com/hask/
 http://learnyouahaskell.com/chapters
 https://www.youtube.com/watch?v=re96UgMk6GQ Simon Peyton Jones
+https://malv.in/2018/funcproglog/L1.pdf
